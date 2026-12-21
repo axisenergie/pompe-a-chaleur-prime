@@ -1,4 +1,4 @@
-# pompe-a-chaleur-prime.fr - publication automatique
+# pompe-a-chaleur-prime.fr
 User-agent: *
 Allow: /
 
