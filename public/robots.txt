@@ -1,4 +1,4 @@
-# Site pompe-a-chaleur-prime.fr
+# pompe-a-chaleur-prime.fr - mise en ligne automatique
 User-agent: *
 Allow: /
 
