@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pompe-a-chaleur-prime.fr/sitemap.xml
